@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name · Full-stack web and mobile developer</title>
+  <meta name="description" content="Portfolio of Your Name. A full-stack pet adoption catalog built with Node.js, Express and MongoDB, and Attention Ally, a mobile classroom app with face-tracking analytics on Firebase.">
+  <meta name="theme-color" content="#f5f6fb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c0e1b" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://YOUR-USERNAME.github.io/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Your Name · Full-stack web and mobile developer">
+  <meta property="og:description" content="A full-stack pet adoption catalog and Attention Ally, a mobile classroom app with face-tracking analytics.">
+  <meta property="og:url" content="https://YOUR-USERNAME.github.io/">
+  <meta property="og:image" content="https://YOUR-USERNAME.github.io/assets/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+
+  <script>
+    /* Set the theme before first paint so there is no flash. */
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/js/main.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Your Name",
+    "url": "https://YOUR-USERNAME.github.io/",
+    "sameAs": ["https://github.com/YOUR-USERNAME"],
+    "jobTitle": "Full-stack web and mobile developer"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#work">Skip to projects</a>
+
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#top" aria-label="Your Name, back to top">
+        <span class="mark" aria-hidden="true">YN</span><span>Your Name</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ======================= HERO ======================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div>
+          <h1 id="hero-title">Full-stack web and mobile apps, built end to end.</h1>
+          <p class="lead">I build working products: the interface, the server and the data behind it. Here are two projects you can explore.</p>
+          <div class="actions">
+            <a class="btn primary" href="#work">See the work</a>
+            <a class="btn" href="https://github.com/YOUR-USERNAME" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+              GitHub
+            </a>
+          </div>
+          <ul class="jump" aria-label="Projects">
+            <li><a href="#pet-catalog"><b>Pet Catalog</b><span>Full-stack web app</span></a></li>
+            <li><a href="#attention-ally"><b>Attention Ally</b><span>Mobile app with face-tracking analytics</span></a></li>
+          </ul>
+        </div>
+
+        <div class="stage" aria-hidden="false">
+          <div class="browser">
+            <div class="browser-bar"><span class="dots"><i></i><i></i><i></i></span><span class="url">localhost:3000/petSearch.html</span></div>
+            <div class="browser-screen">
+              <img src="assets/img/pet-search-1000.webp"
+                   srcset="assets/img/pet-search-1000.webp 1000w, assets/img/pet-search-1600.webp 1600w"
+                   sizes="(min-width: 1020px) 620px, 92vw"
+                   width="1600" height="1632"
+                   alt="The Pet Catalog search page: a filter bar above a grid of pet cards with photos, breed tags and profile buttons."
+                   fetchpriority="high" decoding="async">
+            </div>
+          </div>
+          <div class="phone b">
+            <img src="assets/img/aa-analytics.webp" width="288" height="592" alt="Attention Ally room analytics screen showing the share of time a student was in frame." decoding="async">
+          </div>
+          <div class="phone a">
+            <img src="assets/img/aa-teacher-dashboard.webp" width="408" height="881" alt="Attention Ally teacher dashboard with room counts and quick actions." decoding="async">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= WORK ======================= -->
+    <section id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="work-title">Selected work</h2>
+          <p>One web app and one mobile app, each taken from interface to data.</p>
+        </div>
+
+        <!-- ---------- Pet Catalog ---------- -->
+        <article class="project" id="pet-catalog" aria-labelledby="pet-title">
+          <header class="project-head">
+            <div>
+              <h3 id="pet-title">Pet Catalog<span class="tag">Web app</span></h3>
+              <p class="lede">An adoption catalog where visitors browse pets, filter them, and add new profiles with a photo.</p>
+            </div>
+            <div>
+              <ul class="chips" aria-label="Technologies used">
+                <li>Node.js</li><li>Express</li><li>Handlebars</li><li>MongoDB</li><li>Mongoose</li><li>Multer</li><li>Jest</li><li>ESLint</li><li>GitHub Actions</li>
+              </ul>
+              <div class="actions">
+                <a class="btn primary" href="https://github.com/PatrickBro12244/SWENG-4A" rel="noopener">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+                  View source on GitHub
+                </a>
+              </div>
+            </div>
+          </header>
+
+          <div data-viewer>
+            <div class="browser">
+              <div class="browser-bar"><span class="dots"><i></i><i></i><i></i></span><span class="url" data-viewer-url>localhost:3000/petSearch.html</span></div>
+              <div class="browser-screen" id="viewer-panel" role="tabpanel" tabindex="0" aria-label="Screenshot of the selected page. Scroll to see more.">
+                <img data-viewer-img
+                     src="assets/img/pet-search-1000.webp"
+                     srcset="assets/img/pet-search-1000.webp 1000w, assets/img/pet-search-1600.webp 1600w"
+                     sizes="(min-width: 1020px) 1060px, 92vw"
+                     width="1600" height="1632"
+                     alt="The Pet Catalog search page: a filter bar above a grid of pet cards with photos, breed tags and profile buttons."
+                     loading="lazy" decoding="async">
+              </div>
+            </div>
+
+            <div class="tabs" role="tablist" aria-label="Pet Catalog pages">
+              <button class="tab" role="tab" aria-selected="false" tabindex="-1" aria-controls="viewer-panel"
+                      data-url="localhost:3000/index.html"
+                      data-src="assets/img/pet-landing-1000.webp"
+                      data-srcset="assets/img/pet-landing-1000.webp 1000w, assets/img/pet-landing-1600.webp 1600w"
+                      data-w="1600" data-h="1000"
+                      data-alt="The landing page: a large violet paw button in the center with the line “Click the paw to enter”.">
+                <img src="assets/img/pet-landing-480.webp" width="480" height="300" alt="" loading="lazy" decoding="async">Landing
+              </button>
+              <button class="tab" role="tab" aria-selected="true" tabindex="0" aria-controls="viewer-panel"
+                      data-url="localhost:3000/petSearch.html"
+                      data-src="assets/img/pet-search-1000.webp"
+                      data-srcset="assets/img/pet-search-1000.webp 1000w, assets/img/pet-search-1600.webp 1600w"
+                      data-w="1600" data-h="1632"
+                      data-alt="The Pet Catalog search page: a filter bar above a grid of pet cards with photos, breed tags and profile buttons.">
+                <img src="assets/img/pet-search-480.webp" width="480" height="490" alt="" loading="lazy" decoding="async">Search
+              </button>
+              <button class="tab" role="tab" aria-selected="false" tabindex="-1" aria-controls="viewer-panel"
+                      data-url="localhost:3000/petProfile.html"
+                      data-src="assets/img/pet-profile-1000.webp"
+                      data-srcset="assets/img/pet-profile-1000.webp 1000w, assets/img/pet-profile-1600.webp 1600w"
+                      data-w="1600" data-h="1020"
+                      data-alt="A pet profile page for a Labrador named Buddy, with a large photo, description and an info panel listing age, species, breed, size and shelter.">
+                <img src="assets/img/pet-profile-480.webp" width="480" height="306" alt="" loading="lazy" decoding="async">Pet profile
+              </button>
+              <button class="tab" role="tab" aria-selected="false" tabindex="-1" aria-controls="viewer-panel"
+                      data-url="localhost:3000/createProfile.html"
+                      data-src="assets/img/pet-create-1000.webp"
+                      data-srcset="assets/img/pet-create-1000.webp 1000w, assets/img/pet-create-1600.webp 1600w"
+                      data-w="1600" data-h="1060"
+                      data-alt="The create-profile form with a name field, dropdowns for species, breed, age and size, an image upload box, a description box and Create and Cancel buttons.">
+                <img src="assets/img/pet-create-480.webp" width="480" height="318" alt="" loading="lazy" decoding="async">Add a pet
+              </button>
+              <button class="tab" role="tab" aria-selected="false" tabindex="-1" aria-controls="viewer-panel"
+                      data-url="localhost:3000/messages.html"
+                      data-src="assets/img/pet-messages-1000.webp"
+                      data-srcset="assets/img/pet-messages-1000.webp 1000w, assets/img/pet-messages-1600.webp 1600w"
+                      data-w="1600" data-h="1075"
+                      data-alt="The messaging screen with a list of previous chats on the left and a conversation with violet and white message bubbles on the right.">
+                <img src="assets/img/pet-messages-480.webp" width="480" height="322" alt="" loading="lazy" decoding="async">Messages
+              </button>
+            </div>
+            <p class="viewer-hint">Pick a page above. Tall pages scroll inside the window.</p>
+          </div>
+
+          <ul class="facts">
+            <li><h4>Browse and filter</h4><p>A card grid that narrows by species, breed, age and size.</p></li>
+            <li><h4>Add a pet</h4><p>A form with image upload. Photos are saved on the server and the details in MongoDB.</p></li>
+            <li><h4>Profiles and messaging</h4><p>Each card opens a full pet page. A messaging screen is included as a UI prototype.</p></li>
+            <li><h4>Automated checks</h4><p>GitHub Actions workflows run ESLint, Jest and Super-Linter on the code.</p></li>
+          </ul>
+        </article>
+
+        <!-- ---------- Attention Ally ---------- -->
+        <article class="project" id="attention-ally" aria-labelledby="aa-title">
+          <header class="project-head">
+            <div>
+              <h3 id="aa-title">Attention Ally<span class="tag">Mobile app</span></h3>
+              <p class="lede">A classroom app that shows teachers how engaged students are during a session, with avatars and a coin market to keep students interested.</p>
+            </div>
+            <div>
+              <ul class="chips" aria-label="Technologies and skills">
+                <li>Mobile app</li><li>Firebase</li><li>Face tracking</li><li>UI prototyping</li>
+              </ul>
+            </div>
+          </header>
+
+          <div data-strip>
+            <div class="strip-controls">
+              <button class="icon-btn" type="button" data-dir="-1" aria-label="Scroll screenshots left">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+              </button>
+              <button class="icon-btn" type="button" data-dir="1" aria-label="Scroll screenshots right">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+              </button>
+            </div>
+            <div class="strip" tabindex="0" role="group" aria-label="Attention Ally screenshots, scrollable">
+              <figure class="shot">
+                <button type="button" data-full="assets/img/aa-auth.webp" data-alt="Attention Ally sign-in screen with student and teacher options, next to the create-account screen." data-caption="Sign in as a student or teacher, or create an account.">
+                  <img src="assets/img/aa-auth.webp" width="869" height="846" alt="Attention Ally sign-in screen with student and teacher options, next to the create-account screen." loading="lazy" decoding="async">
+                </button>
+                <figcaption>Sign in as a student or teacher, or create an account.</figcaption>
+              </figure>
+              <figure class="shot">
+                <button type="button" data-full="assets/img/aa-home-market.webp" data-alt="Student home showing level, coins and items, next to the avatar market." data-caption="Student home with level and coins, beside the avatar market.">
+                  <img src="assets/img/aa-home-market.webp" width="871" height="881" alt="Student home showing level, coins and items, next to the avatar market." loading="lazy" decoding="async">
+                </button>
+                <figcaption>Student home with level and coins, beside the avatar market.</figcaption>
+              </figure>
+              <figure class="shot">
+                <button type="button" data-full="assets/img/aa-student-home.webp" data-alt="Final student home screen with an avatar, coin balance and tabs, next to the avatar customization screen." data-caption="The final student home and avatar customization.">
+                  <img src="assets/img/aa-student-home.webp" width="624" height="600" alt="Final student home screen with an avatar, coin balance and tabs, next to the avatar customization screen." loading="lazy" decoding="async">
+                </button>
+                <figcaption>The final student home and avatar customization.</figcaption>
+              </figure>
+              <figure class="shot">
+                <button type="button" data-full="assets/img/aa-market.webp" data-alt="Avatar market screen where students browse head items." data-caption="Avatar market with head items to browse and buy.">
+                  <img src="assets/img/aa-market.webp" width="284" height="600" alt="Avatar market screen where students browse head items." loading="lazy" decoding="async">
+                </button>
+                <figcaption>Avatar market with head items to browse and buy.</figcaption>
+              </figure>
+              <figure class="shot">
+                <button type="button" data-full="assets/img/aa-rooms.webp" data-alt="Rooms list with Math and Filipino rooms, next to a room's participant list." data-caption="Rooms list and room details with participants.">
+                  <img src="assets/img/aa-rooms.webp" width="626" height="600" alt="Rooms list with Math and Filipino rooms, next to a room's participant list." loading="lazy" decoding="async">
+                </button>
+                <figcaption>Rooms list and room details with participants.</figcaption>
+              </figure>
+              <figure class="shot">
+                <button type="button" data-full="assets/img/aa-teacher-dashboard.webp" data-alt="Teacher dashboard with room counts, quick actions and an empty room list." data-caption="Teacher dashboard with quick actions and the room list.">
+                  <img src="assets/img/aa-teacher-dashboard.webp" width="408" height="881" alt="Teacher dashboard with room counts, quick actions and an empty room list." loading="lazy" decoding="async">
+                </button>
+                <figcaption>Teacher dashboard with quick actions and the room list.</figcaption>
+              </figure>
+              <figure class="shot">
+                <button type="button" data-full="assets/img/aa-create-room.webp" data-alt="Three steps of creating a room, from room information to review, then the room management screen." data-caption="Creating a room in steps, then managing the live session.">
+                  <img src="assets/img/aa-create-room.webp" width="1299" height="881" alt="Three steps of creating a room, from room information to review, then the room management screen." loading="lazy" decoding="async">
+                </button>
+                <figcaption>Creating a room in steps, then managing the live session.</figcaption>
+              </figure>
+              <figure class="shot">
+                <button type="button" data-full="assets/img/aa-join-session.webp" data-alt="Join Rooms list next to a live learning session with the camera on." data-caption="Joining a room, then the live learning session with the camera on.">
+                  <img src="assets/img/aa-join-session.webp" width="871" height="881" alt="Join Rooms list next to a live learning session with the camera on." loading="lazy" decoding="async">
+                </button>
+                <figcaption>Joining a room, then the live learning session with the camera on.</figcaption>
+              </figure>
+              <figure class="shot">
+                <button type="button" data-full="assets/img/aa-analytics.webp" data-alt="Room analytics screen showing 81.5 percent in frame and 18.5 percent out of frame for a student." data-caption="Room analytics with face-tracking results for a student.">
+                  <img src="assets/img/aa-analytics.webp" width="288" height="592" alt="Room analytics screen showing 81.5 percent in frame and 18.5 percent out of frame for a student." loading="lazy" decoding="async">
+                </button>
+                <figcaption>Room analytics with face-tracking results for a student.</figcaption>
+              </figure>
+              <figure class="shot">
+                <button type="button" data-full="assets/img/aa-analytics-before.webp" data-alt="The first version of the analytics screen, a phone showing in-frame percentage and session details." data-caption="The first analytics layout, from the prototype.">
+                  <img src="assets/img/aa-analytics-before.webp" width="466" height="849" alt="The first version of the analytics screen, a phone showing in-frame percentage and session details." loading="lazy" decoding="async">
+                </button>
+                <figcaption>The first analytics layout, from the prototype.</figcaption>
+              </figure>
+              <figure class="shot">
+                <button type="button" data-full="assets/img/aa-analytics-after.webp" data-alt="Updated analytics card with plain-language summaries such as mostly in frame, eyes mostly open and looking forward." data-caption="The updated analytics card, with plain-language summaries next to the numbers.">
+                  <img src="assets/img/aa-analytics-after.webp" width="335" height="310" alt="Updated analytics card with plain-language summaries such as mostly in frame, eyes mostly open and looking forward." loading="lazy" decoding="async">
+                </button>
+                <figcaption>The updated analytics card, with plain-language summaries next to the numbers.</figcaption>
+              </figure>
+              <figure class="shot">
+                <button type="button" data-full="assets/img/aa-firebase.webp" data-alt="Firebase console showing the app's stored session data." data-caption="The Firebase console holding the app's data.">
+                  <img src="assets/img/aa-firebase.webp" width="800" height="342" alt="Firebase console showing the app's stored session data." loading="lazy" decoding="async">
+                </button>
+                <figcaption>The Firebase console holding the app's data.</figcaption>
+              </figure>
+            </div>
+          </div>
+
+          <ul class="facts">
+            <li><h4>Two roles</h4><p>Students and teachers sign in to different experiences, each with its own dashboard and tools.</p></li>
+            <li><h4>Rooms and sessions</h4><p>Teachers set up rooms and questions and start live sessions. Students join from a room list.</p></li>
+            <li><h4>Avatars and a market</h4><p>Students customize an avatar and spend coins on characters, clothing and accessories.</p></li>
+            <li><h4>Attention analytics</h4><p>Camera-based face tracking reports time in frame, smile, eye openness and head direction.</p></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ======================= SKILLS ======================= -->
+    <section id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="skills-title">What I work with</h2>
+          <p>The tools behind the two projects above.</p>
+        </div>
+        <div class="skills">
+          <div class="skill"><h3>Front end</h3><ul><li>HTML and CSS</li><li>JavaScript</li><li>Handlebars templates</li><li>Responsive layouts</li></ul></div>
+          <div class="skill"><h3>Back end</h3><ul><li>Node.js</li><li>Express</li><li>File uploads with Multer</li></ul></div>
+          <div class="skill"><h3>Data and cloud</h3><ul><li>MongoDB and Mongoose</li><li>Firebase</li></ul></div>
+          <div class="skill"><h3>Mobile</h3><ul><li>App interface design</li><li>Role-based flows</li><li>Camera and face-tracking analytics</li></ul></div>
+          <div class="skill"><h3>Quality and workflow</h3><ul><li>Git and GitHub</li><li>GitHub Actions</li><li>Jest and ESLint</li><li>UI prototyping</li></ul></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================= CONTACT ======================= -->
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact">
+          <div>
+            <h2 id="contact-title">Get in touch</h2>
+            <p>Have a project or a role in mind? Send a note and I'll get back to you.</p>
+          </div>
+          <div class="actions">
+            <a class="btn" href="mailto:you@example.com">Email me</a>
+            <a class="btn ghost" href="https://github.com/YOUR-USERNAME" rel="noopener">GitHub profile</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Your Name</span>
+      <span>Plain HTML, CSS and JavaScript, hosted on GitHub Pages.</span>
+    </div>
+  </footer>
+
+  <!-- Lightbox for Attention Ally screenshots -->
+  <dialog class="lightbox" id="lightbox" aria-label="Screenshot viewer">
+    <div class="lb-inner">
+      <img data-lb-img src="" alt="">
+      <p class="lb-cap" data-lb-cap></p>
+    </div>
+    <button class="lb-btn lb-close" type="button" data-lb-close aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+    <button class="lb-btn lb-prev" type="button" data-lb-prev aria-label="Previous screenshot">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    <button class="lb-btn lb-next" type="button" data-lb-next aria-label="Next screenshot">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+    </button>
+  </dialog>
+</body>
+</html>
